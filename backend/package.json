@@ -1,11 +1,11 @@
 {
   "name": "sushi-cafe-backend",
   "version": "1.0.0",
-  "description": "Simple backend for Sushi & Mocha Café - handles login, signup, and authentication",
+  "description": "Simple backend for Sushi & Mocha Caf\u00e9 - handles login, signup, and authentication",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "author": "Morsalin",
   "license": "MIT",
